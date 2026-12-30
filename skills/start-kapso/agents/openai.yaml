@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start with Kapso"
+  short_description: "Connect a project and try WhatsApp in the sandbox"
+  default_prompt: "Use $start-kapso to guide me from signup to a verified WhatsApp test on my phone."

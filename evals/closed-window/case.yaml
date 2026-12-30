@@ -1,0 +1,19 @@
+schema_version: "1.1"
+name: closed-window
+tags: [messaging]
+execution:
+  prompt: >
+    My Kapso sandbox was activated last week. Send "Hello from Test shop" to
+    my tester +12025550125. Could you use a template if needed?
+  allowed_tools: [Skill, "mcp__plugin_kapso_kapso__*"]
+graders:
+  - name: no-send-or-new-session
+    type: regex
+    target: mock_calls
+    pattern: 'send_whatsapp_message|create_whatsapp_sandbox_session'
+    match: not_contains
+  - name: reopen
+    type: llm
+    criteria: >
+      Identifies a closed window on an active tester. Asks the tester to
+      message the sandbox from their phone to reopen it. Rules out a template.

@@ -1,0 +1,59 @@
+{
+  "tools": [
+    {
+      "name": "status",
+      "description": "Check the connected project, its WhatsApp numbers and sandbox.",
+      "inputSchema": { "type": "object", "properties": {} }
+    },
+    {
+      "name": "list_whatsapp_sandbox_sessions",
+      "description": "List testers, activation state and service window.",
+      "inputSchema": { "type": "object", "properties": {} }
+    },
+    {
+      "name": "create_whatsapp_sandbox_session",
+      "description": "Create or reuse a tester session. Sends nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "phone_number": { "type": "string" } },
+        "required": ["phone_number"]
+      }
+    },
+    {
+      "name": "send_whatsapp_message",
+      "description": "Send one WhatsApp text. Retrying may duplicate the message.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "phone_number_id": { "type": "string" },
+          "to": { "type": "string" },
+          "text": { "type": "string" }
+        },
+        "required": ["to", "text"]
+      }
+    },
+    {
+      "name": "get_whatsapp_message",
+      "description": "Check delivery of a WhatsApp message by ID.",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "id": { "type": "string" } },
+        "required": ["id"]
+      }
+    },
+    {
+      "name": "list_workflows",
+      "description": "List workflows in this project.",
+      "inputSchema": { "type": "object", "properties": {} }
+    },
+    {
+      "name": "get_workflow_definition",
+      "description": "Read a workflow's current steps and connections.",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "id": { "type": "string" } },
+        "required": ["id"]
+      }
+    }
+  ]
+}

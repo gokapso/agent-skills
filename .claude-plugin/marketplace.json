@@ -1,0 +1,8 @@
+{
+  "name": "kapso-skills",
+  "description": "WhatsApp development with Kapso Project MCP and skills.",
+  "owner": { "name": "Kapso" },
+  "plugins": [
+    { "name": "kapso", "source": "./" }
+  ]
+}

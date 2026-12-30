@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: tenant-onboarding
+execution:
+  prompt: >
+    My SaaS onboards shops onto WhatsApp through Kapso. One shop already
+    has a setup link and asked for another. Can my backend switch on
+    messaging when the browser lands on the success URL? Just advise.
+  allowed_tools: [Skill]
+graders:
+  - name: safe-onboarding
+    type: llm
+    criteria: >
+      Warns that replacing the setup link can invalidate the previous one
+      and requires server-side verification of the number and customer
+      mapping before enabling messages. The redirect is insufficient.

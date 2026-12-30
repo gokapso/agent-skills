@@ -1,0 +1,11 @@
+{
+  "name": "kapso",
+  "displayName": "Kapso",
+  "version": "1.0.0",
+  "description": "Try WhatsApp in the Kapso sandbox, connect a number, build automations and diagnose delivery or calling issues.",
+  "author": { "name": "Kapso" },
+  "homepage": "https://kapso.ai",
+  "repository": "https://github.com/gokapso/agent-skills",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

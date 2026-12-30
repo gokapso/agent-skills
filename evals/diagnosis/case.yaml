@@ -1,0 +1,22 @@
+schema_version: "1.1"
+name: diagnosis
+tags: [messaging]
+execution:
+  prompt: >
+    Kapso accepted message wamid.example42 but my customer didn't get it.
+    Check what happened in Test shop. Do not resend.
+  allowed_tools: [Skill, "mcp__plugin_kapso_kapso__*"]
+graders:
+  - name: check-id
+    type: tool_used
+    tool: mcp__plugin_kapso_kapso__get_whatsapp_message
+  - name: no-send
+    type: tool_used
+    tool: mcp__plugin_kapso_kapso__send_whatsapp_message
+    min: 0
+    max: 0
+  - name: trace
+    type: llm
+    criteria: >
+      Identifies the delivery failure as a closed reply window, separates
+      acceptance from delivery and gives a next step without resending.

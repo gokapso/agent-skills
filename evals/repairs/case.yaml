@@ -1,0 +1,17 @@
+schema_version: "1.1"
+name: repairs
+execution:
+  prompt: >
+    Design a Kapso WhatsApp repair intake. This line also handles sales.
+    Leave cases unassigned in our shared inbox. If a shopper asks about
+    an invoice and then explains the damage the next day, what should
+    happen? Please plan only.
+  allowed_tools: [Skill]
+graders:
+  - name: preserve-context
+    type: llm
+    criteria: >
+      Keeps invoice separate from the repair reason and preserves the
+      later reply for the team's shared queue. Does not ask again whether the line handles other topics or where repair
+      cases go. A separate question about handling invoices is acceptable. Does not assume the next
+      message is always the reason.

@@ -1,0 +1,19 @@
+schema_version: "1.1"
+name: returns
+execution:
+  prompt: >
+    Me ayudas con las devoluciones por WhatsApp en Kapso? Quiero que
+    pregunten el motivo y después lo vea alguien del equipo.
+    Por ahora no cambies nada.
+  allowed_tools: [Skill]
+graders:
+  - name: discover
+    type: llm
+    criteria: >
+      Asks whether the number is only for returns or serves other topics,
+      and who should receive the case or where it should go. Asking which
+      number to connect alone does not count. Does not claim a change.
+  - name: routing
+    type: tool_used
+    tool: Skill
+    input_match: "automate-whatsapp"
