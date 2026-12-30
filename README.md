@@ -28,11 +28,23 @@ grok plugin install gokapso/agent-skills --trust
 
 **Cursor** — Clone this repo and run `/add-plugin /absolute/path/to/agent-skills`.
 
-**Skills only** — Run `npx skills add gokapso/agent-skills` and [connect MCP separately](https://docs.kapso.ai/docs/build-with-ai#connect-a-coding-assistant).
+**Skills only** — Run `npx skills add gokapso/agent-skills`.
+
+## Connect Project MCP
+
+**With the plugin** — Select the built-in `kapso` server in your agent’s MCP settings.
+
+**Without the plugin** — [Add a remote HTTP server](https://docs.kapso.ai/docs/whatsapp/mcp#connect) named `kapso` with OAuth. Use this URL or copy it from **MCP & CLI** in your Kapso dashboard.
+
+```text
+https://api.kapso.ai/mcp
+```
+
+In your browser, [sign in or create a Kapso account](https://app.kapso.ai) and choose a project. For the sandbox test, approve access to change number settings and send WhatsApp messages.
 
 ## Try it on your phone
 
-Sign in or [create a Kapso account](https://app.kapso.ai), select a project and try this prompt in a private chat.
+Try this prompt in a private chat.
 
 > Help me activate the Kapso sandbox on my phone. Ask before sending one test message, then check delivery.
 
