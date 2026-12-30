@@ -20,6 +20,12 @@ codex plugin add kapso@kapso-skills
 /plugin install kapso@kapso-skills
 ```
 
+**Grok Build**
+
+```sh
+grok plugin install gokapso/agent-skills --trust
+```
+
 **Cursor** — Clone this repo and run `/add-plugin /absolute/path/to/agent-skills`.
 
 **Skills only** — Run `npx skills add gokapso/agent-skills` and [connect MCP separately](https://docs.kapso.ai/docs/build-with-ai#connect-a-coding-assistant).
