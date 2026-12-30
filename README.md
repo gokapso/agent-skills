@@ -1,8 +1,8 @@
-# Kapso for coding assistants
+# Kapso for Agents
 
 ![Kapso Agent Skills and Project MCP](assets/kapso-agent-skills.svg)
 
-Connect your coding assistant to [Kapso](https://kapso.ai) to send WhatsApp messages, build automations, debug delivery and set up voice calls. The plugin includes [five skills](skills) and [Project MCP](https://docs.kapso.ai/docs/whatsapp/mcp).
+Connect your agent to [Kapso](https://kapso.ai) to send WhatsApp messages, build automations, debug delivery and set up voice calls. The plugin includes [five skills](skills) and [Project MCP](https://docs.kapso.ai/docs/whatsapp/mcp).
 
 ## Install
 
