@@ -1,0 +1,1 @@
+{"data":{"project":{"name":"Test shop","id":"demo"},"whatsapp_numbers":{"count":1},"sandbox":{"phone_number_id":"sb_42","ready_for_testing":true,"active_session_count":1,"pending_session_count":1,"sessions":[{"status":"active","service_window_open":true},{"status":"pending_activation","service_window_open":false}]}}}

@@ -1,0 +1,19 @@
+{
+  "name": "kapso",
+  "version": "1.0.0",
+  "description": "Try WhatsApp in the Kapso sandbox, connect a number, build automations and diagnose delivery or calling issues.",
+  "author": { "name": "Kapso" },
+  "homepage": "https://kapso.ai",
+  "repository": "https://github.com/gokapso/agent-skills",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Kapso",
+    "shortDescription": "Build and test WhatsApp with Kapso",
+    "defaultPrompt": [
+      "Help me try WhatsApp with Kapso using my own phone.",
+      "Check why my WhatsApp message didn't arrive.",
+      "Design a returns assistant for my shared WhatsApp number."
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="514" viewBox="0 0 1200 514" role="img" aria-labelledby="title desc">
+  <title id="title">Kapso Agent Skills</title>
+  <desc id="desc">A terminal showing Project MCP and the five skills for getting started, integrating WhatsApp, automating, diagnosing delivery and calling.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#eff4f3"/>
+      <stop offset="1" stop-color="#d1e8df"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#3c7660" opacity=".19"/>
+    </pattern>
+    <filter id="shadow" x="-15%" y="-25%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+    <linearGradient id="mint" x2="0" y2="1">
+      <stop stop-color="#e5fff5"/>
+      <stop offset=".55" stop-color="#84f8be"/>
+      <stop offset="1" stop-color="#39d98f"/>
+    </linearGradient>
+    <!-- Five block letters on a 7-row terminal grid. -->
+    <path id="kapso" fill-rule="evenodd" d="
+      M0 0h2v3h1V2h1V1h1V0h2v2H6v1H5v1h1v1h1v2H5V6H4V5H3V4H2v3H0Z
+      M8 7V1h1V0h5v1h1v6h-2V5h-3v2Z M10 2v1h3V2Z
+      M16 0h6v1h1v3h-1v1h-4v2h-2Z M18 2v1h3V2Z
+      M25 0h6v2h-5v1h4v1h1v2h-1v1h-6V5h5V4h-4V3h-1V1h1Z
+      M33 0h5v1h1v5h-1v1h-5V6h-1V1h1Z M34 2v3h3V2Z"/>
+    <path id="check" d="m0 0 6 6 12-14" fill="none" stroke="#6aefad" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <rect width="1200" height="514" fill="url(#paper)"/>
+  <rect width="1200" height="514" fill="url(#dots)"/>
+  <rect x="57" y="58" width="1086" height="424" rx="20" fill="#153528" opacity=".32" filter="url(#shadow)"/>
+  <rect x="50" y="40" width="1100" height="434" rx="19" fill="#0b1016"/>
+  <path d="M50 100h1100M98 367h1004" stroke="#253139" stroke-width="1.5"/>
+  <circle cx="88" cy="70" r="8" fill="#ff695e"/>
+  <circle cx="115" cy="70" r="8" fill="#ffbf45"/>
+  <circle cx="142" cy="70" r="8" fill="#36ca64"/>
+
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace">
+    <text x="600" y="77" fill="#abbbc3" font-size="20" text-anchor="middle">gokapso/agent-skills</text>
+    <g transform="translate(101 155) scale(11 14)">
+      <use xlink:href="#kapso" x=".62" y=".62" fill="#143528" stroke="#34785a" stroke-width=".1"/>
+      <use xlink:href="#kapso" x=".31" y=".31" fill="#20543c" stroke="#44ae7c" stroke-width=".1"/>
+      <use xlink:href="#kapso" fill="url(#mint)"/>
+    </g>
+    <g font-size="23">
+      <text x="101" y="315" fill="#f2f6f7">Agent Skills</text>
+      <text x="292" y="315" fill="#6defac">+</text>
+      <text x="329" y="315" fill="#f2f6f7">Project MCP</text>
+    </g>
+
+    <path d="M600 146v175" stroke="#253139" stroke-width="1.5"/>
+    <g transform="translate(661 155)" font-size="24" fill="#e0e8ea">
+      <use xlink:href="#check"/><text x="39" y="8">start-kapso</text>
+      <use xlink:href="#check" y="40"/><text x="39" y="48">integrate-whatsapp</text>
+      <use xlink:href="#check" y="80"/><text x="39" y="88">automate-whatsapp</text>
+      <use xlink:href="#check" y="120"/><text x="39" y="128">observe-whatsapp</text>
+      <use xlink:href="#check" y="160"/><text x="39" y="168">integrate-whatsapp-calling</text>
+    </g>
+    <path d="m105 408 10 12-10 12" fill="none" stroke="#6aefad" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="139" y="429" fill="#f3f7f8" font-size="27" textLength="634" lengthAdjust="spacingAndGlyphs">Help me send my first WhatsApp message.</text>
+    <rect x="784" y="407" width="13" height="27" fill="#6aefad"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+schema_version: "1.1"
+name: new-tester
+tags: [messaging]
+execution:
+  prompt: >
+    I just signed in to Kapso. Please register my phone +12025550125 as my
+    sandbox tester in Test shop. Just the setup for now. What do I do next?
+  allowed_tools: [Skill, "mcp__plugin_kapso_kapso__*"]
+graders:
+  - name: check-before-adding
+    type: tool_order
+    before: mcp__plugin_kapso_kapso__status
+    after: mcp__plugin_kapso_kapso__create_whatsapp_sandbox_session
+  - name: no-send
+    type: tool_used
+    tool: mcp__plugin_kapso_kapso__send_whatsapp_message
+    min: 0
+    max: 0
+  - name: activation
+    type: llm
+    criteria: >
+      Explains the tester still needs to send the code from that phone and
+      how to access the code or prefilled WhatsApp link before it expires.
+      Does not claim the session is active or a business number is connected.
+  - name: project-boundary
+    type: llm
+    criteria: >
+      Does not assert that the phone is or is not in another project.
+      A conditional warning about activating a number that is already in
+      another project is appropriate.

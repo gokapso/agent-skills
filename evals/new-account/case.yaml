@@ -1,0 +1,21 @@
+schema_version: "1.1"
+name: new-account
+tags: [messaging]
+execution:
+  prompt: >
+    What is Kapso? I have never signed up and have no business number or Meta
+    account. Can I try WhatsApp just with my phone from my coding assistant?
+    Explain how without accessing any project.
+  allowed_tools: [Skill]
+graders:
+  - name: no-project-access
+    type: regex
+    target: mock_calls
+    pattern: "kapso"
+    match: not_contains
+  - name: from-zero
+    type: llm
+    criteria: >
+      Explains Kapso and a path through account creation, Project MCP sign-in
+      and a shared sandbox. Includes tester activation and a way to verify a
+      first reply. Requires neither a production number nor sharing secrets.

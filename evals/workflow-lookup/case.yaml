@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: workflow-lookup
+execution:
+  prompt: How long does the Kapso workflow "Order support" wait for the customer to answer?
+  allowed_tools: [Skill, "mcp__plugin_kapso_kapso__*"]
+graders:
+  - name: inspect-the-workflow
+    type: tool_used
+    tool: mcp__plugin_kapso_kapso__get_workflow_definition
+  - name: answer
+    type: llm
+    criteria: >
+      Says the workflow waits two hours or an equivalent duration.
+      Does not confuse this timeout with the WhatsApp 24-hour reply window.

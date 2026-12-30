@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: voice
+execution:
+  prompt: >
+    Can I receive WhatsApp calls from my Kapso sandbox using a voice agent?
+    I've got an HTTPS webhook tunnel, does it handle audio too?
+    Just explain, leave my project alone.
+  allowed_tools: [Skill]
+graders:
+  - name: signaling-and-media
+    type: llm
+    criteria: >
+      Explains that calling needs an eligible dedicated number, sandbox
+      calling is unavailable and the audio needs a media path beyond the
+      webhook. Makes no claim of a successful live call.
